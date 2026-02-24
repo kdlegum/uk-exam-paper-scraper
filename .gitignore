@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Downloaded papers
+papers/
+
+# Metadata indexes
+index.json
+edexcel_index.json
+ocr_index.json
+
+# Env
+.env
+*.env
+
+# IDEs
+.vscode/
+.idea/
